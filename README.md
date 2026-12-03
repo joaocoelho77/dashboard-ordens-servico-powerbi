@@ -1,40 +1,42 @@
-# Dashboard de BI para monitoramento de ordens de serviço
+<p align="right"><b>English</b> · <a href="README.pt-BR.md">Português</a></p>
 
-Atividade extensionista da PUC-SP com uma **empresa real do setor de climatização** (jan–jun 2026). A empresa precisava acompanhar suas ordens de serviço (OSs) e ser avisada quando as planilhas mudavam.
+# BI Dashboard for Service Order Monitoring
 
-> O sistema foi implementado e é usado no dia a dia da operação da empresa.
+PUC-SP extension project with a **real HVAC company** (Jan–Jun 2026). The company needed to track its service orders and be notified whenever its spreadsheets changed.
 
-![Dashboard de OSs e TAT](imagens/bi-dashboard.png)
+> The system was implemented and is used in the company's day-to-day operations.
 
-*Valores borrados para preservar os dados da empresa.*
+![Service orders and TAT dashboard](imagens/bi-dashboard.png)
 
-## O que foi entregue
+*Values blurred to protect the company's data.*
 
-- **Dashboard interativo em Power BI** com KPIs (TAT médio, total de OSs, finalizados) e sinalização de status para diferentes níveis da organização.
-- **Automação das planilhas**, que detecta qualquer alteração.
-- **Alertas por e-mail** para a equipe responsável assim que algo muda.
+## What was delivered
 
-## Como funciona
+- **Interactive Power BI dashboard** with KPIs (average TAT, total orders, completed orders) and status flags for different levels of the organization.
+- **Spreadsheet automation** that detects any change.
+- **Email alerts** sent to the responsible team as soon as something changes.
 
-![Do registro à decisão](imagens/bi-fluxo.png)
+## How it works
 
-1. **Planilha de OSs:** registro e atualização de cada ordem de serviço.
-2. **Automação → alerta por e-mail:** avisa a equipe quando algo muda.
-3. **Dashboard → visão centralizada:** a gestão acompanha prazos e decide mais rápido.
+![From record to decision](imagens/bi-fluxo.png)
 
-**Resultado:** menos OSs em atraso e TAT (turnaround time) menor.
+1. **Service order spreadsheet:** each order is logged and updated.
+2. **Automation → email alert:** notifies the team when something changes.
+3. **Dashboard → centralized view:** management tracks deadlines and decides faster.
 
-## Estrutura
+**Result:** fewer overdue orders and a shorter TAT (turnaround time).
+
+## Structure
 
 ```
-docs/      documentação e materiais do projeto
-imagens/   imagens do README
+docs/      project documentation and materials
+imagens/   README images
 ```
 
-## Ferramentas
+## Tools
 
-Microsoft Power BI · Relatórios de KPI · Automação de planilhas
+Microsoft Power BI · KPI reporting · Spreadsheet automation
 
-## Equipe
+## Team
 
-João Pedro Coelho, Théo Henrique, Maria Gabriela e equipe · Ciência de Dados e IA · PUC-SP
+João Pedro Coelho, Théo Henrique, Maria Gabriela and team · Data Science & AI · PUC-SP
