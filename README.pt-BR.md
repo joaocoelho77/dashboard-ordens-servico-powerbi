@@ -39,4 +39,4 @@ Microsoft Power BI · Relatórios de KPI · Automação de planilhas
 
 ## Equipe
 
-João Pedro Coelho, Théo Henrique, Maria Gabriela e equipe · Ciência de Dados e IA · PUC-SP
+João Pedro Coelho, Théo Henrique, [Maria Gabriela](https://github.com/mgabrieladumont) e equipe · Ciência de Dados e IA · PUC-SP

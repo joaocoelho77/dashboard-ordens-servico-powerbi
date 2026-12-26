@@ -39,4 +39,4 @@ Microsoft Power BI · KPI reporting · Spreadsheet automation
 
 ## Team
 
-João Pedro Coelho, Théo Henrique, Maria Gabriela and team · Data Science & AI · PUC-SP
+João Pedro Coelho, Théo Henrique, [Maria Gabriela](https://github.com/mgabrieladumont) and team · Data Science & AI · PUC-SP
